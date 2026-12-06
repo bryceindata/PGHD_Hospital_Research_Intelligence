@@ -2,7 +2,7 @@
 
 An interactive educational prototype showing how patient-generated health data (PGHD) research workflows could be translated into hospital research insights and executive priorities.
 
-## Executive summary (high-school friendly)
+## Executive summary
 
 People create health-related data through wearable devices, phone apps, meal logs, and other tools. The challenge is that these sources may use different formats, units, clocks, and measurement rules. Some readings may be missing or poorly documented.
 
