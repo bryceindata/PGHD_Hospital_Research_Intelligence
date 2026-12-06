@@ -1,0 +1,3 @@
+Educational demonstration package.
+The PGHD-Ready software repository is licensed under Apache License 2.0; see the upstream repository for its complete license and third-party dataset terms.
+The separately generated CSV scenario in this package is synthetic and provided for educational demonstration.
